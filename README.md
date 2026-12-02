@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Mahesh 👋
+Network Engineer · CCNA · ex-Arista
 
-<!--
-**maheshp7799/maheshp7799** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build and automate enterprise networks: routing, switching, VPN and security,
+plus Python/Ansible scripts that cut down repetitive work.
 
-Here are some ideas to get you started:
+## Projects
+- **[multi-branch-enterprise-wan-ipsec-vpn](https://github.com/maheshp7799/multi-branch-enterprise-wan-ipsec-vpn)**:
+  HQ + 2 branches, hub-and-spoke IPsec, NAT/PAT, Cisco ASA + Zone-Based Firewall, Python config validator
+- **[enterprise-lan-deployment-vlan-dhcp-ospf](https://github.com/maheshp7799/enterprise-lan-deployment-vlan-dhcp-ospf)**:
+  VLANs, 802.1Q, inter-VLAN routing, HSRP, DHCP, OSPF, ACLs, port security
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+Cisco IOS/ASA · OSPF · IPsec · NAT · VLANs/STP · Python · Ansible
